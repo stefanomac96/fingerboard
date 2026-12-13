@@ -1,4 +1,4 @@
-const cacheName = "Stelex Software-Fingerboard Simulator (more or less...)-1.00";
+const cacheName = "Stelex Software-Fingerboard Simulator (more or less...)-BETA 1.00.0";
 const contentToCache = [
     "Build/fingerboard.loader.js",
     "Build/fingerboard.framework.js",
